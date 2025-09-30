@@ -1,0 +1,86 @@
+@import "./variables";
+
+@import "./mixins";
+
+@import "./global";
+
+body {
+  background-color: #7d3a85; // light grey-blue background
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 8px; // to offset the fixed navbar
+}
+
+.hero {
+
+  text-align: center;
+
+  padding: 4rem 1rem;
+
+  background: linear-gradient(120deg, $primary-color, $secondary-color);
+
+  color: rgb(249, 247, 247);
+
+
+  $primary-color: #49daed; // You can choose any color you want
+
+.btn {
+  background-color: $primary-color;
+  color: rgb(10, 6, 9);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: darken($primary-color, 15%);
+  }
+}
+
+}
+
+
+.about,
+
+.projects,
+
+.contact {
+
+  padding: 3rem 1rem;
+
+  max-width: 800px;
+
+  margin: auto;
+  text-align: center;
+color: #f5f8f9;
+}
+
+
+.project-list {
+
+  display: flex;
+
+  gap: 1rem;
+
+  flex-wrap: wrap;
+
+
+  .project-card {
+
+    flex: 1 1 200px;
+
+    background: rgb(108, 222, 240);
+
+    border: 1px solid #34035e;
+
+    padding: 1rem;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 6px rgba(219, 115, 205, 0.1);
+
+  }
+}
+
