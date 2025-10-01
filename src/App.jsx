@@ -129,6 +129,17 @@ are operated via a touchscreen, and rely on mobile apps.        </p>
           </p>
         </div>
       </section>
+      
+      {/* Footer */}
+<footer className="bg-dark text-light text-center py-4 mt-5">
+  <div className="container">
+    <p className="mb-1">&copy; {new Date().getFullYear()} Sibongile Tech Lady. All rights reserved.</p>
+    <p className="mb-0">
+      Made with 💙 using React & Bootstrap
+    </p>
+  </div>
+</footer>
+
 
     </div>
   );
