@@ -9,7 +9,6 @@ function App() {
       <nav className="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div className="container">
           <a className="navbar-brand d-flex align-items-center" href="#hero">
-            🤍Sibongile Tech Lady🤍
           </a>
           <button
             className="navbar-toggler"
@@ -50,7 +49,7 @@ function App() {
               height="150"
             />
         <div className="container text-center">
-          <h1>Sibongile Anna Rathokwane</h1>
+          <h1>Sibongile Tech Lady</h1>
           <p>Aspiring Developer | Designer | Creator</p>
           <br />
           <a href="#projects" className="btn btn-primary">View My Work</a>
@@ -62,7 +61,7 @@ function App() {
         <div className="container">
           <h2>About Me</h2>
           <p>
-            I’m a beginner React developer learning to build awesome apps with modern tools.
+          I specialize in diagnosing hardware and software issues, managing user accounts, and delivering prompt, user-friendly support to minimize downtime.
           </p>
         </div>
       </section>
@@ -79,7 +78,6 @@ function App() {
         <p className="card-text">
 wireless earbuds, but can also be referred to as Bluetooth earbuds, 
 true wireless earbuds (TWS), or simply earphones.        </p>
-        <a href="#" className="btn btn-outline-primary mt-auto">View Products</a>
       </div>
     </div>
   </div>
@@ -96,7 +94,6 @@ true wireless earbuds (TWS), or simply earphones.        </p>
         <p className="card-text">
 smartphone is a type of cellphone with advanced computing capabilities, 
 including a mobile operating system like iOS or Android.        </p>
-        <a href="#" className="btn btn-outline-primary mt-auto">View Products</a>
       </div>
     </div>
   </div>
@@ -113,7 +110,6 @@ including a mobile operating system like iOS or Android.        </p>
         <p className="card-text">
 a portable wearable computer that resembles a wristwatch. Most modern smartwatches 
 are operated via a touchscreen, and rely on mobile apps.        </p>
-        <a href="#" className="btn btn-outline-primary mt-auto">View Products</a>
       </div>
     </div>
   </div>
@@ -125,11 +121,11 @@ are operated via a touchscreen, and rely on mobile apps.        </p>
         <div className="container">
           <h2>Contact</h2>
           <p>
-            Email me at <a href="mailto:sibongilearathokwane@gmail.com">sibongilearathokwane@gmail.com</a>
+            Email me at : sibongilearathokwane@gmail.com
           </p>
         </div>
       </section>
-      
+
       {/* Footer */}
 <footer className="bg-dark text-light text-center py-4 mt-5">
   <div className="container">
